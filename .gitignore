@@ -1,0 +1,20 @@
+# Virtual environments
+venv/
+.venv/
+env/
+path/            # stray virtualenv that lives under path/to/venv
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Secrets — never commit your API key
+.env
+*.env
+
+# OS / editor cruft
+.DS_Store
+.idea/
+.vscode/
